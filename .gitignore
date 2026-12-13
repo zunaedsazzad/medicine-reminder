@@ -1,0 +1,60 @@
+# Build output
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+# .NET / NuGet
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+project.lock.json
+project.fragment.lock.json
+artifacts/
+.packages/
+
+# MAUI / Android build artifacts
+*.apk
+*.aab
+*.keystore
+*.jks
+Resources/Raw/*.db
+
+# Rider / JetBrains
+.idea/
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+
+# OS noise
+.DS_Store
+Thumbs.db
+*~
+
+# Local databases / SQLite sidecars
+*.db
+*.db3
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db3-wal
+*.sqlite-wal
+*.sqlite3-wal
+*.db-shm
+*.db3-shm
+*.sqlite-shm
+*.sqlite3-shm
+
+# Local environment and signing secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pfx
+*.cer
